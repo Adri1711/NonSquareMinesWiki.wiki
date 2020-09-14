@@ -3,7 +3,7 @@
 The aliases are _nsmine_ and _nonsquaremines_
 
 * **nsmine**
-** Shows the help menu
+    * Shows the help menu
 * **nsmine list**
 > Shows the list of mines
 * **nsmine vanish**
