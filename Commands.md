@@ -13,7 +13,7 @@
     * Shows the list of mines
 * **nsmine vanish**
     * Toggle vanish on a mine
-* **nsmine tp `mine`**
+* **nsmine tp `<mine>`**
     * Teleports to a mine
 * **nsmine info `mine`**
     * Shows the info of a mine
