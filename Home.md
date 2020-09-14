@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/ho7yEtb.png[/img]
+![](https://i.imgur.com/ho7yEtb.png)
 
 # **Summary**
 
