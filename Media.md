@@ -10,4 +10,4 @@
 
 ## Holographic examples
 
-![](https://imgur.com/hpsHo6y.png)   ![](https://imgur.com/kWp2Wta.png)
+![](https://imgur.com/hpsHo6y.png)![](https://imgur.com/kWp2Wta.png)
