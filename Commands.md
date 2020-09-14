@@ -33,3 +33,5 @@
     * Convert all the mines from MineResetLite to NonSquareMines
 * **nsmine reload**
     * Reload the plugin
+
+_See Media to see the creation menu_
