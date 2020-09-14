@@ -1,4 +1,4 @@
-![](https://imgur.com/1EcYosq)
+![](https://i.imgur.com/1EcYosq.png)
 
 The aliases are _nsmine_ and _nonsquaremines_
 
