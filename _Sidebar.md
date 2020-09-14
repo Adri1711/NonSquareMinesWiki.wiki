@@ -1,4 +1,5 @@
 * [Home](https://github.com/Adri1711/NonSquareMinesWiki/wiki)
+* [Features](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Features)
 * [Commands](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Commands)
 * [Permissions](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Permission)
 * [Configuration](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Configuration)
