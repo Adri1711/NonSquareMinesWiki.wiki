@@ -1,6 +1,6 @@
 ![](https://imgur.com/hKBjSZ5.png)
 
-## Creation Menu
+## **Creation Menu**
 
 ### Mine Creation
 ![](https://imgur.com/jo4u4mG.png)
