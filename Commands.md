@@ -1,6 +1,11 @@
 ![](https://i.imgur.com/1EcYosq.png)
 
-The aliases are _nsmine_ and _nonsquaremines_
+## Aliases
+
+* _nsmine_ 
+* _nonsquaremines_
+
+## Commands
 
 * **nsmine**
     * Shows the help menu
