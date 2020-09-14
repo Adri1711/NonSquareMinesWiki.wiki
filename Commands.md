@@ -25,7 +25,7 @@
     * Cover all reset blocks with the block you have in your hand (it might be useful sometimes :D )
 * **nsmine reset <mine>**
     * Force the reset of a mine
-* **nsmine disable <mine>**
+* **nsmine disable `mine`**
     * Disables a mine
 * **nsmine enable <mine>**
     * Enables a mine if it has been disabled
