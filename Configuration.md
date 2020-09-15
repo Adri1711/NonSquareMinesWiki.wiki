@@ -1,4 +1,30 @@
 ![](https://imgur.com/VQJkEXU.png)
+***
+
+* `bypassWorldGuard` : true
+
+* `secondsToCheckResets` : Number of seconds to check if a mine is ready to reset. If the mine has reached the time reset or the percentage mined you configured for each mine.
+
+* `secondsToUpdateSigns` : Number of seconds to update all signs and holographics
+
+* `materialForMine` : Block that will be used to mark the 'mining blocks' when creating a Mine. See tutorial on media section
+
+* `autoDisappearPlacedBlocks` : Auto remove blocks player puts on a mine region
+
+* `secondsToDisappearBlocks` : Seconds to make blocks  placed dissapear when `autoDisappearPlacedBlocks` is enabled
+
+* `whitelistBlocksDisappear` : List of blocks whitelisted to avoid them from disappearing when `autoDisappearPlacedBlocks` is enabled
+  
+* `asyncResetMine` : Configuration to make mine resets async to avoid lag spikes on resets when you have large mines. Recommended: `true`.
+
+* `blocksResetsPerTask` : Number of blocks that will reset per `ticksDelayPerTask` when `asyncResetMine` is enabled.
+
+* `ticksDelayPerTask` : Ticks for making each reset task when `asyncResetMine` is enabled.
+
+* `layouts` : List of layouts for Signs and Holographics. See placeholders section
+ 
+
+***
 <details> 
 <summary>See Full config file</summary>
 
