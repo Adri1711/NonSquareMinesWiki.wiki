@@ -8,7 +8,7 @@ Create any type of mine, let your imagination run free. Look at the image sectio
 
 # **Dependencies**
 
-To get **NSM **working you will need my library, [Lib1711](https://www.spigotmc.org/resources/lib1711.35982/)
+To get **NSM** working you will need my library, [Lib1711](https://www.spigotmc.org/resources/lib1711.35982/)
 
 One optional dependency to have holographics on mine is [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)
 
