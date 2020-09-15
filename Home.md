@@ -6,6 +6,12 @@ Bored of always seeing the same type of square mine on all servers? **NonSquareM
 
 Create any type of mine, let your imagination run free. Look at the image section to see some examples!
 
+# **Dependencies**
+
+To get NSM working you will need my library, [Lib1711](https://www.spigotmc.org/resources/lib1711.35982/)
+
+One optional dependency to have holographics on mine is [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)
+
 # **Support**
 
 If you still have any doubt even with the wiki, you can access the discord for more help! [Click here to join!](https://discord.com/invite/a2npuXM)
