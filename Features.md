@@ -24,6 +24,9 @@
 * _**Lucky chests**_
     * Fully configurable chests to make them appear in your mines without dependencies
 
+* _**Async Resets**_
+    * Optiona asynchronous resets of mines to avoid lag spikes when having large mines (100k blocks or more), totally configurable!
+
 * _**Permission system**_
     * Optional permissions system to avoid players for other ranks to mine a wrong one. Using this system you don't need to create extra WorldGuard regions or something like that. _Example, you don't want an 'A' Rank user to mine 'B' mine until he ranks to B. _
 
