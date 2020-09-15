@@ -1,3 +1,7 @@
+<details> 
+<summary>See Full config file</summary>
+
+
 ```
 #################################################################
 #		      NonSquareMines				#
@@ -54,3 +58,4 @@ layouts:
   - '&b%current_per% &r% mined'
   - Reset @ &c%reset_per%&0%
 ```
+</details>
