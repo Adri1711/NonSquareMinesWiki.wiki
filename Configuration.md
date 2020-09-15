@@ -21,7 +21,7 @@
 
 * `ticksDelayPerTask` : Ticks for making each reset task when `asyncResetMine` is enabled.
 
-* `layouts` : List of layouts for Signs and Holographics. See placeholders section
+* `layouts` : List of layouts for Signs and Holographics. See [Placeholders section](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Placeholders)
  
 
 ***
