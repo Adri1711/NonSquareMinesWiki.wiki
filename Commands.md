@@ -21,6 +21,8 @@
     * Begin the creation of a mine
 * **`nsmine edit <mine>`**
     * Edits a mine
+* **`nsmine sel <mine>`**
+    * Select the mine region with WorldEdit
 * **`nsmine cover <mine>`**
     * Cover all reset blocks with the block you have in your hand (it might be useful sometimes :D )
 * **`nsmine reset <mine>`**
