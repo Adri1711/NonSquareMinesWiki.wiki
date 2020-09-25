@@ -14,6 +14,8 @@
     * nonsquaremines.createmine
 * **`nsmine edit <mine>`**
     * nonsquaremines.editmine
+* **`nsmine sel <mine>`**
+    * nonsquaremines.selectmine
 * **`nsmine cover <mine>`**
     * nonsquaremines.covermine
 * **`nsmine reset <mine>`**
