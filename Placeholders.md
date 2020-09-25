@@ -19,7 +19,7 @@
 
 * `%text_composition%` : Block composition of the mine just using text (Just for holographics)
 
-* `%top_mined_1%`... `%top_mined_10%` : Top of blocks mined on the reset
+* `%top_mined_1%` ... `%top_mined_10%` : Top of blocks mined on the reset
 
-* `%top_mined_player_1%`... `%top_mined_player_10%` : Top of players that mined on the reset
+* `%top_mined_player_1%` ... `%top_mined_player_10%` : Top of players that mined on the reset
 
