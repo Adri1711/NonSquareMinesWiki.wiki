@@ -56,6 +56,9 @@ materialForMine: 'GOLD_BLOCK'
 #Enable this if you want that the blocks that users put in a mine disappears in X seconds
 autoDisappearPlacedBlocks: true
 
+#Enable this if you want that the blocks that disappears are drop. Only works if autoDisappearPlacedBlocks is enabled
+dropDisappearedPlacedBlocks: true
+
 #Use it only if autoDisappearPlacedBlocks is enabled
 secondsToDisappearBlocks: 6
 
@@ -63,6 +66,10 @@ secondsToDisappearBlocks: 6
 whitelistBlocksDisappear:
   - 'BEACON'
 
+#Blacklist of items that cant be placed on mines
+blacklistBlocksPlace:
+  - 'ICE'
+  
 #Async Resetting mine to avoid lag when a huge mine resets. 
 #Totally recommended to have it true
 asyncResetMine: true
@@ -82,6 +89,8 @@ ticksDelayPerTask: 1
 #%reset_time% -> Reset time left
 #%composition% -> Block composition of the mine (Just for holographics)
 #%text_composition% -> Block composition of the mine just using text (Just for holographics)
+#%top_mined_1% ... %top_mined_10% -> Top of blocks mined on the reset
+#%top_mined_player_1% ... %top_mined_player_10% -> Top of players that mined on the reset
 layouts:
   default:
   - 'Mine: &a%minename%'
