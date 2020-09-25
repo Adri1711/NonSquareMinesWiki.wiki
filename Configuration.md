@@ -11,9 +11,13 @@
 
 * `autoDisappearPlacedBlocks` : Auto remove blocks player puts on a mine region
 
+* `dropDisappearedPlacedBlocks` : Drop instead of disappear blocks. Only works if `autoDisappearPlacedBlocks` is enabled
+
 * `secondsToDisappearBlocks` : Seconds to make blocks  placed dissapear when `autoDisappearPlacedBlocks` is enabled
 
 * `whitelistBlocksDisappear` : List of blocks whitelisted to avoid them from disappearing when `autoDisappearPlacedBlocks` is enabled
+
+* `blacklistBlocksPlace` : List of blocks blcacklisted to avoid them from being placed on mine region
   
 * `asyncResetMine` : Configuration to make mine resets async to avoid lag spikes on resets when you have large mines. Recommended: `true`.
 
