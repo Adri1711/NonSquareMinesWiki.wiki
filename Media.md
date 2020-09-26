@@ -12,6 +12,20 @@
 
 ![](https://imgur.com/hpsHo6y.png)![](https://imgur.com/kWp2Wta.png)
 
+## **Mine examples**
+
+![](https://imgur.com/RAgLi8T.png)
+
+![](https://imgur.com/2ZKFeSR.png)
+
+![](https://imgur.com/9dhpp0n.png)
+
+![](https://imgur.com/bFlk83T.png)
+
+![](https://imgur.com/f1Im4R1.png)
+
+
+
 
 ## **How to setup a mine**
 
