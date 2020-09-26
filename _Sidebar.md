@@ -5,3 +5,5 @@
 * [Configuration](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Configuration)
     * [Placeholders](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Placeholders)
 * [Media](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media)
+    * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
+
