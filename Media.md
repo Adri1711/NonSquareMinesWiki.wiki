@@ -30,6 +30,7 @@ Then you will put a sign like this somewhere:
 
 ![](https://imgur.com/hpsHo6y.png)![](https://imgur.com/kWp2Wta.png)
 ![](https://imgur.com/UnKEnhH.gif)
+![](https://imgur.com/nCyFYSx.gif)
 
 ## **How to setup a mine**
 
