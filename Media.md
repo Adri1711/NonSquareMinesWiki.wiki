@@ -29,6 +29,7 @@ Then you will put a sign like this somewhere:
 ## **Holographic examples**
 
 ![](https://imgur.com/hpsHo6y.png)![](https://imgur.com/kWp2Wta.png)
+![](https://imgur.com/UnKEnhH.gif)
 
 ## **How to setup a mine**
 
