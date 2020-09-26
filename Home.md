@@ -14,4 +14,8 @@ One optional dependency to have holographics on mine is [HolographicDisplays](ht
 
 # **Support**
 
-If you still have any doubt even with the wiki, you can access the discord for more help! _**Click the image to join**_ [![](https://imgur.com/Uo58cRp.png)](https://discord.com/invite/a2npuXM)
+If you still have any doubt even with the wiki, you can access the discord for more help! _**Click the image to join**_ 
+<div align="center">
+<a href="https://discord.com/invite/a2npuXM"><img src="https://imgur.com/Uo58cRp.png" /></a>
+</div>
+
