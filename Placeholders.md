@@ -13,6 +13,8 @@
 
 * `%reset_per%` : Reset Percentage
 
+* `%reset_time_extended_format%` : Reset time left extended version
+
 * `%reset_time%` : Reset time left
 
 * `%composition%` : Block composition of the mine (Just for holographics)
