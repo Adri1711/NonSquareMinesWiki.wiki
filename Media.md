@@ -15,5 +15,5 @@
 
 ## **How to setup a mine**
 
-[![NonSquareMines Tutorial](https://imgur.com/mkxnTec.png)](https://www.youtube.com/watch?v=Z3YkoeQ3jVY&t "Video Title")
+[![NonSquareMines Tutorial](https://imgur.com/mkxnTec.png)](https://www.youtube.com/watch?v=Z3YkoeQ3jVY&t "NonSquareMines Tutorial")
 
