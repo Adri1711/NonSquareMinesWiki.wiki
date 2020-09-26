@@ -28,6 +28,10 @@ Then you will put a sign like this somewhere:
 
 ![](https://imgur.com/hpsHo6y.png)![](https://imgur.com/kWp2Wta.png)
 
+## **How to setup a mine**
+
+[![NonSquareMines Tutorial](https://imgur.com/mkxnTec.png)](https://www.youtube.com/watch?v=Z3YkoeQ3jVY&t "NonSquareMines Tutorial")
+
 ## **Mine examples**
 
 ![](https://imgur.com/RAgLi8T.png)
@@ -39,11 +43,3 @@ Then you will put a sign like this somewhere:
 ![](https://imgur.com/bFlk83T.png)
 
 ![](https://imgur.com/f1Im4R1.png)
-
-
-
-
-## **How to setup a mine**
-
-[![NonSquareMines Tutorial](https://imgur.com/mkxnTec.png)](https://www.youtube.com/watch?v=Z3YkoeQ3jVY&t "NonSquareMines Tutorial")
-
