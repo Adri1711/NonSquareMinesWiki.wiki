@@ -6,4 +6,8 @@
     * [Placeholders](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Placeholders)
 * [Media](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media)
     * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
+    * [Lucky Chest Creation](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#lucky-chest-of-mine-creation)
+    * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
+    * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
+    * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
 
