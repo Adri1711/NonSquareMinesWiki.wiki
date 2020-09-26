@@ -36,4 +36,4 @@
 * **`nsmine reload`**
     * Reload the plugin
 
-**_See Media to see the creation menu_**
+[**_See Media to see the creation menu_**](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#mine-creation)
