@@ -5,6 +5,8 @@
 
 * `%current_per%` : Current percentage mined
 
+* `%current_per_bar%` : Current percentage mined using bars
+
 * `%minename%` : Mine name
 
 * `%broken%` : Blocks broken
