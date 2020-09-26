@@ -7,7 +7,7 @@
 * [Media](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media)
     * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
     * [Lucky Chest Creation](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#lucky-chest-of-mine-creation)
-    * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
-    * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
-    * [Creation Menu](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#creation-menu)
-
+    * [How to setup a sign](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#how-to-setup-a-sign)
+    * [Holographic Examples](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#holographic-examples)
+    * [How to setup a mine (Video)](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#how-to-setup-a-mine)
+    * [Mine Examples](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#mine-examples)
