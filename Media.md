@@ -3,10 +3,24 @@
 ## **Creation Menu**
 
 ### Mine Creation
+
 ![](https://imgur.com/jo4u4mG.png)
 
 ### Lucky Chest of Mine creation
+
 ![](https://imgur.com/m529fWR.png)
+
+## **How to setup a sign**
+
+To setup a mine sign first you have to edit a mine, for example: /nsmine edit T
+Then you will put a sign like this somewhere:
+![](https://imgur.com/niiziqu.png)
+
+**Example:**
+![](https://imgur.com/MZ8Sqx8.png)
+
+![](https://imgur.com/cP9mb7x.png)
+
 
 ## **Holographic examples**
 
