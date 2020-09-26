@@ -28,7 +28,7 @@
     * Optional asynchronous resets of mines to avoid lag spikes when having large mines (100k blocks or more), totally configurable!
 
 * _**Permission system**_
-    * Optional permissions system to avoid players for other ranks to mine a wrong one. Using this system you don't need to create extra WorldGuard regions or something like that. _Example, you don't want an 'A' Rank user to mine 'B' mine until he ranks to B. _
+    * Optional permissions system to avoid players for other ranks to mine a wrong one. Using this system you don't need to create extra WorldGuard regions or something like that. **Example, you don't want an 'A' Rank user to mine 'B' mine until he ranks to B**
 
 * _**Plugin Conversion**_
     * To make easier to get this plugin working if you already have a server using mine plugin, NSM can convert all the configuration from MineResetLite and MineResetLitePlus to NSM with just a command
