@@ -3,7 +3,7 @@
 * _**Customizable mines shapes**_
     * NonSquareMines allows you to create every shape of mine. Until now plugins only allowed rectangle, circular mines or schematics that don't randomize the minerals inside it.
       With NSM you just have to create your shape and define the "minable blocks" with gold blocks, after you set the region, the other blocks will get protected by the plugin and the users will only be able to mine the blocks that were gold blocks.
-      See the tutorial on the media section to understand it better! 
+      [See the tutorial on the media section to understand it better! ](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#how-to-setup-a-mine)
  
 * _**Support Explosion plugins**_
     * NSM supports all types of explosion plugins or custom enchantments like TokenEnchants
@@ -15,14 +15,14 @@
     * You can choose how a mine must be reset, time reset or percentage blocks mined reset
 
 * _**Signs and holographics**_
-    * Signs and Holographics compatibility with layouts configurables with a lot of placeholders. See placeholders section for info and media section for examples.
+    * Signs and Holographics compatibility with layouts configurables with a lot of placeholders. See [placeholders section](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Placeholders) for info and [media section](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#holographic-examples) for examples.
     * (Holographics needs _HolographicDisplays_ to work)
 
 * _**Vanish System**_
     * Vanish system to prevent players for disturbing each other when mining!
 
 * _**Lucky chests**_
-    * Fully configurable chests to make them appear in your mines without dependencies
+    * Fully configurable chests to make them appear in your mines without dependencies. [See media to see creation menu!](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Media#lucky-chest-of-mine-creation)
 
 * _**Async Resets**_
     * Optional asynchronous resets of mines to avoid lag spikes when having large mines (100k blocks or more), totally configurable!
